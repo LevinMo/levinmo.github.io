@@ -1,7 +1,7 @@
 const test=require('node:test')
 const assert=require('node:assert/strict')
 const {create,check,act}=require('./model')
-test('8 requests, 6 active suppliers, 4 blocked',()=>{
+test('8 requests, 6 active suppliers, 5 blocked',()=>{
  const s=create()
  assert.equal(s.active.length,6)
  assert.deepEqual(s.cases.map(c=>check(s,c).blocked),[true,false,true,false,true,true,true,false])
