@@ -21,7 +21,7 @@ Orientierung an [SAP MDG – Changing a Business Partner](https://help.sap.com/d
 | Aktivierung | Nur einen geprüften Antrag in den Bestand übernehmen |
 | Kontrolle | Zeit, Rolle, Begründung und Feldstände im lokalen Änderungsverlauf prüfen |
 
-**Ausgangslage:** 6 aktive Partner, 8 Anträge. 4 Anträge sind gesperrt. Die Zähler beziehen sich auf den jeweiligen Sitzungsstand. Die Sperrquote bezieht sich nur auf Anträge in Prüfung. Eine Ablehnung bereinigt die Warteschlange, sie erhöht nicht automatisch die Qualität der Stammdaten.
+**Ausgangslage:** 6 aktive Partner, 8 Anträge. 5 Anträge sind gesperrt. Die Zähler beziehen sich auf den jeweiligen Sitzungsstand. Die Sperrquote bezieht sich nur auf Anträge in Prüfung. Eine Ablehnung bereinigt die Warteschlange, sie erhöht nicht automatisch die Qualität der Stammdaten.
 
 **Regeln:** Alle sechs Felder sind Pflicht. PLZ für DE fünf, für AT und CH vier Ziffern. Demo-Register-ID aus Ländercode, Bindestrich und vier Ziffern. Verdacht bei gleicher ID oder gleicher normalisierter Firma mit PLZ und Land. Die Namensregel ignoriert Satzzeichen, Großschreibung und diakritische Zeichen. Keine automatische Zusammenführung. Bei einer legitimen Namensgleichheit wäre in der Praxis eine belegte Ausnahmeentscheidung nötig. Keine Prüfung realer Adressen.
 
